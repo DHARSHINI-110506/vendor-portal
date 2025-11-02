@@ -1,0 +1,15 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Django database and static files
+db.sqlite3
+/static/
+.env
+
+# VS Code settings
+.vscode/
+
+# Virtual environments
+venv/
+env/
